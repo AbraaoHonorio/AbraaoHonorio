@@ -1,11 +1,11 @@
 ### Hi there 👋, I'm Abraão Honório! Let me present a little about myself
 
-Software Engineer with a focus on the backend, Technical Lecturer, Community Leader, Open Source Enthusiast, and Bachelor of Science in Computing Engineering from the Federal University of Paraíba (UFPB), Brazil. Has experience in the following areas of computing: Web system development, software development, cloud computing, architecture software, microservices architecture pattern, and mobile.
-I am currently a TML at [QuintoAndar](https://github.com/quintoandar).
+Software Engineer with a focus on the backend, Technical Lecturer, Community Leader, Open Source Enthusiast, and Bachelor of Science in Computing Engineering from the Federal University of Paraíba (UFPB), Brazil. 
+Has experience in the following areas of computing: Web system development, software development, cloud computing, architecture software, microservices architecture pattern, and mobile. I am currently a Engineering Tech Manager at [QuintoAndar](https://github.com/quintoandar).
 
 ## :triangular_flag_on_post: Technical skills
 
-- Programming languages: C#, Python and Typescript
+- Programming languages: Kotlin, Java, Python, C# and Typescript
 - Front end: React and Angular
 - DevOps and Cloud Computing expertise: Docker, AWS, ArgoCD, and  Jenkins
 - Database / Data structure store: SQL Server, PostgreSQL, MongoDB, Azure(service bus, blob), AWS(S3, SQS, Kinesis Firehouse), RabbitMQ, Kafka and Redis
